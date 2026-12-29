@@ -1,16 +1,69 @@
-# React + Vite
+# Primer proyecto con React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Proyecto académico de frontend · React + Vite
 
-Currently, two official plugins are available:
+Una aplicación de práctica que reúne los primeros conceptos de React: componentes reutilizables, composición de interfaces y estilos CSS. Es parte de mi proceso de formación como desarrollador.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Qué incluye
 
-## React Compiler
+- Componentes independientes: encabezado, saludo, perfil y pie de página.
+- Estructura modular y punto de entrada con React.
+- Entorno de desarrollo y compilación con Vite.
+- Reglas de calidad de código con ESLint.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologías
 
-## Expanding the ESLint configuration
+| Tecnología | Uso |
+| --- | --- |
+| JavaScript | Lógica y componentes |
+| React 19 | Interfaz de usuario |
+| Vite 7 | Entorno de desarrollo y build |
+| CSS | Presentación y estilos |
+| ESLint | Análisis estático |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Cómo ejecutarlo
+
+Requisitos: Node.js compatible con Vite 7 y npm. Se incluye un archivo de bloqueo de dependencias.
+
+```bash
+git clone https://github.com/Zuletaa17/mi-primer-proyecto.git
+cd mi-primer-proyecto
+npm ci
+npm run dev
+```
+
+Para analizar o compilar el proyecto:
+
+```bash
+npm run lint
+npm run build
+```
+
+> Nota técnica: en sistemas sensibles a mayúsculas y minúsculas, los imports de los componentes en `src/App.jsx` deben coincidir exactamente con los nombres de archivo. La revisión de documentación detectó esta diferencia; la comprobación de build queda pendiente.
+
+## Estructura
+
+```text
+src/
+  App.jsx
+  App.css
+  index.css
+  main.jsx
+  assets/
+    components/
+      Header.jsx
+      Saludo.jsx
+      Perfil.jsx
+      Footer.jsx
+      Card.css
+```
+
+## Estado del proyecto
+
+Ejercicio de aprendizaje. No es una aplicación comercial ni está publicado como servicio.
+
+**Próximo paso:** verificar compilación en un entorno sensible a mayúsculas y minúsculas y añadir una captura del resultado real.
+
+---
+
+Desarrollado por [Juan Zuleta](https://github.com/Zuletaa17).
